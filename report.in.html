@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settlement close &amp; cash forecast</title>
+<style>
+${styles}</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Financial export QA <span></span> January–March 2026</p>
+      <h1>Settlement close &amp; cash forecast</h1>
+      <p class="hero-deck">Three months of processor activity checked against remittance and posted bank receipts.</p>
+    </div>
+    <div class="hero-scope">
+      <b>Fictional USD records</b>
+      <span>Reviewed export · release 2</span>
+    </div>
+  </header>
+
+  <section class="summary" aria-label="Verified outcomes">
+    <article class="metric">
+      <p>February cash cleared after correction</p>
+      <strong>$release_delta</strong>
+      <span>Two deposits had the right amounts but wrong posting keys.</span>
+    </article>
+    <article class="metric">
+      <p>March bank credits still held</p>
+      <strong>$bank_hold</strong>
+      <span>Duplicate, missing and unmatched records remain visible.</span>
+    </article>
+    <article class="metric">
+      <p>Advance forecast error</p>
+      <strong>$plan_mae <small>MAE</small></strong>
+      <span>Mean absolute error across three fictional months. Benchmark $benchmark_mae.</span>
+    </article>
+  </section>
+
+  <div class="review">
+    <section class="panel" aria-labelledby="close-title">
+      <div class="panel-heading">
+        <div><p class="eyebrow">Monthly close</p><h2 id="close-title">Cash reconciliation</h2></div>
+        <a href="sample/close_controls.csv">Independent controls <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="table-wrap">
+        <table aria-label="Corrected USD close bridge by month">
+          <thead><tr><th scope="col">USD</th><th scope="col">January</th><th scope="col">February</th><th scope="col">March</th></tr></thead>
+          <tbody>$close_rows</tbody>
+        </table>
+      </div>
+      <p class="panel-note">March ending processor balance includes <b>$pending pending</b> a bank credit. Held bank credits also include an unmatched $unlinked deposit.</p>
+    </section>
+
+    <section class="panel forecast" aria-labelledby="forecast-title">
+      <div class="panel-heading">
+        <div><p class="eyebrow">Advance forecast</p><h2 id="forecast-title">What cash arrived?</h2></div>
+        <a href="sample/cashbook.csv">Actuals ledger <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="table-wrap">
+        <table aria-label="Cash actuals, advance estimate and absolute errors">
+          <thead><tr><th scope="col">Month</th><th scope="col">Posted</th><th scope="col">Estimate</th><th scope="col">Error</th><th scope="col">Benchmark error</th></tr></thead>
+          <tbody>$forecast_rows</tbody>
+        </table>
+      </div>
+      <p class="panel-note"><span class="legend actual"></span> Posted <span class="legend advance"></span> Estimate. Only inputs visible before each month feed its estimate. The last available cashbook total won in January.</p>
+    </section>
+  </div>
+
+  <section class="details" aria-label="Transaction-level proof">
+    <article class="finding main-finding">
+      <span class="flag">Corrected</span>
+      <h3>Same cash, wrong posting keys</h3>
+      <p><b>ST-201</b> and <b>ST-202</b> had exchanged sale and fee keys. Remittance exposed the swap. February posted credits stayed <b>$feb_posted</b>.</p>
+      <p class="bridge"><span>$feb_before released</span><span aria-hidden="true">→</span><strong>$feb_after released</strong></p>
+    </article>
+    <article class="finding">
+      <span class="flag">Held for review</span>
+      <h3>Three open bank exceptions</h3>
+      <ul>
+        <li><span>ST-302 · duplicate fee key</span><b>$duplicate</b></li>
+        <li><span>ST-303 · missing fee key</span><b>$missing</b></li>
+        <li><span>ST-399 · unlinked credit</span><b>$unlinked</b></li>
+      </ul>
+    </article>
+    <article class="finding">
+      <span class="flag">Cutoff checks</span>
+      <h3>Revised fee, later refund</h3>
+      <p>February 14 capture incurs <b>$fee_before</b>, even with a next-day fee posting. The new rate applies February 15, when the sample fee is <b>$fee_after</b>.</p>
+      <p>The <b>$refund</b> refund ($refund_id) links back to a January sale and reduces March cash.</p>
+    </article>
+  </section>
+
+  <footer><span><b>$controls</b> independent close checks · interrupted write preserved the prior close · identical replay made zero writes</span>
+    <a href="evidence/result.json">Full evidence <span aria-hidden="true">↗</span></a></footer>
+</main>
+</body>
+</html>

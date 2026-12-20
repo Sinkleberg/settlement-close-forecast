@@ -1,0 +1,1037 @@
+{
+  "baseline": {
+    "closes": [
+      {
+        "activity_cents": 236895,
+        "bank_hold_cents": 0,
+        "close_on": "2026-01-31",
+        "closing_cents": 95535,
+        "cross_period_refunds": [],
+        "exceptions": [],
+        "fee_checks": [
+          {
+            "activity_date": "2026-01-06",
+            "actual_cents": 3640,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-1101",
+            "effective_on": "2025-10-01",
+            "expected_cents": 3640,
+            "fee_event": "F-1101",
+            "fee_posted_date": "2026-01-07",
+            "fixed_cents": 15,
+            "sale": "S-1101"
+          },
+          {
+            "activity_date": "2026-01-25",
+            "actual_cents": 2465,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-1102",
+            "effective_on": "2025-10-01",
+            "expected_cents": 2465,
+            "fee_event": "F-1102",
+            "fee_posted_date": "2026-01-26",
+            "fixed_cents": 15,
+            "sale": "S-1102"
+          }
+        ],
+        "month": "2026-01",
+        "movement": {
+          "capture": 243000,
+          "fee": -6105,
+          "refund": 0
+        },
+        "opening_cents": 0,
+        "pending_cents": 95535,
+        "posted_cents": 141360,
+        "released_cents": 141360,
+        "unassigned_cents": 0
+      },
+      {
+        "activity_cents": 429111,
+        "bank_hold_cents": 233970,
+        "close_on": "2026-02-28",
+        "closing_cents": 331217,
+        "cross_period_refunds": [],
+        "exceptions": [
+          {
+            "approved_cents": 116985,
+            "approved_keys": [
+              "C-2201",
+              "F-2201"
+            ],
+            "bank_cents": 116985,
+            "bank_date": "2026-02-09",
+            "bank_reference": "B-0209",
+            "batch": "ST-201",
+            "claim_rows": [
+              {
+                "event": "C-2202",
+                "line": 6
+              },
+              {
+                "event": "F-2202",
+                "line": 7
+              }
+            ],
+            "claimed_cents": 116985,
+            "duplicate_keys": [],
+            "fee_variances": [],
+            "missing_keys": [
+              "C-2201",
+              "F-2201"
+            ],
+            "reasons": [
+              "allocation-key-mismatch"
+            ],
+            "unexpected_keys": [
+              "C-2202",
+              "F-2202"
+            ]
+          },
+          {
+            "approved_cents": 116985,
+            "approved_keys": [
+              "C-2202",
+              "F-2202"
+            ],
+            "bank_cents": 116985,
+            "bank_date": "2026-02-11",
+            "bank_reference": "B-0211",
+            "batch": "ST-202",
+            "claim_rows": [
+              {
+                "event": "C-2201",
+                "line": 8
+              },
+              {
+                "event": "F-2201",
+                "line": 9
+              }
+            ],
+            "claimed_cents": 116985,
+            "duplicate_keys": [],
+            "fee_variances": [],
+            "missing_keys": [
+              "C-2202",
+              "F-2202"
+            ],
+            "reasons": [
+              "allocation-key-mismatch"
+            ],
+            "unexpected_keys": [
+              "C-2201",
+              "F-2201"
+            ]
+          }
+        ],
+        "fee_checks": [
+          {
+            "activity_date": "2026-02-06",
+            "actual_cents": 3015,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-2201",
+            "effective_on": "2025-10-01",
+            "expected_cents": 3015,
+            "fee_event": "F-2201",
+            "fee_posted_date": "2026-02-07",
+            "fixed_cents": 15,
+            "sale": "S-2201"
+          },
+          {
+            "activity_date": "2026-02-08",
+            "actual_cents": 3015,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-2202",
+            "effective_on": "2025-10-01",
+            "expected_cents": 3015,
+            "fee_event": "F-2202",
+            "fee_posted_date": "2026-02-09",
+            "fixed_cents": 15,
+            "sale": "S-2202"
+          },
+          {
+            "activity_date": "2026-02-14",
+            "actual_cents": 2526,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-2203",
+            "effective_on": "2025-10-01",
+            "expected_cents": 2526,
+            "fee_event": "F-2203",
+            "fee_posted_date": "2026-02-15",
+            "fixed_cents": 15,
+            "sale": "S-2203"
+          },
+          {
+            "activity_date": "2026-02-15",
+            "actual_cents": 3293,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-2204",
+            "effective_on": "2026-02-15",
+            "expected_cents": 3293,
+            "fee_event": "F-2204",
+            "fee_posted_date": "2026-02-16",
+            "fixed_cents": 25,
+            "sale": "S-2204"
+          }
+        ],
+        "month": "2026-02",
+        "movement": {
+          "capture": 440960,
+          "fee": -11849,
+          "refund": 0
+        },
+        "opening_cents": 95535,
+        "pending_cents": 97247,
+        "posted_cents": 427399,
+        "released_cents": 193429,
+        "unassigned_cents": 0
+      },
+      {
+        "activity_cents": 299545,
+        "bank_hold_cents": 388389,
+        "close_on": "2026-03-31",
+        "closing_cents": 425015,
+        "cross_period_refunds": [
+          {
+            "capture_on": "2026-01-06",
+            "event": "R-1101",
+            "refund_cents": -17250,
+            "refund_on": "2026-03-05",
+            "sale": "S-1101"
+          }
+        ],
+        "exceptions": [
+          {
+            "approved_cents": 116985,
+            "approved_keys": [
+              "C-2201",
+              "F-2201"
+            ],
+            "bank_cents": 116985,
+            "bank_date": "2026-02-09",
+            "bank_reference": "B-0209",
+            "batch": "ST-201",
+            "claim_rows": [
+              {
+                "event": "C-2202",
+                "line": 6
+              },
+              {
+                "event": "F-2202",
+                "line": 7
+              }
+            ],
+            "claimed_cents": 116985,
+            "duplicate_keys": [],
+            "fee_variances": [],
+            "missing_keys": [
+              "C-2201",
+              "F-2201"
+            ],
+            "reasons": [
+              "allocation-key-mismatch"
+            ],
+            "unexpected_keys": [
+              "C-2202",
+              "F-2202"
+            ]
+          },
+          {
+            "approved_cents": 116985,
+            "approved_keys": [
+              "C-2202",
+              "F-2202"
+            ],
+            "bank_cents": 116985,
+            "bank_date": "2026-02-11",
+            "bank_reference": "B-0211",
+            "batch": "ST-202",
+            "claim_rows": [
+              {
+                "event": "C-2201",
+                "line": 8
+              },
+              {
+                "event": "F-2201",
+                "line": 9
+              }
+            ],
+            "claimed_cents": 116985,
+            "duplicate_keys": [],
+            "fee_variances": [],
+            "missing_keys": [
+              "C-2202",
+              "F-2202"
+            ],
+            "reasons": [
+              "allocation-key-mismatch"
+            ],
+            "unexpected_keys": [
+              "C-2201",
+              "F-2201"
+            ]
+          },
+          {
+            "approved_cents": 87089,
+            "approved_keys": [
+              "C-3302",
+              "F-3302"
+            ],
+            "bank_cents": 87089,
+            "bank_date": "2026-03-17",
+            "bank_reference": "B-0317",
+            "batch": "ST-302",
+            "claim_rows": [
+              {
+                "event": "C-3302",
+                "line": 17
+              },
+              {
+                "event": "F-3302",
+                "line": 18
+              },
+              {
+                "event": "F-3302",
+                "line": 19
+              }
+            ],
+            "claimed_cents": 84138,
+            "duplicate_keys": [
+              "F-3302"
+            ],
+            "fee_variances": [],
+            "missing_keys": [],
+            "reasons": [
+              "duplicate-posting-key"
+            ],
+            "unexpected_keys": []
+          },
+          {
+            "approved_cents": 63830,
+            "approved_keys": [
+              "C-3303",
+              "F-3303"
+            ],
+            "bank_cents": 63830,
+            "bank_date": "2026-03-27",
+            "bank_reference": "B-0327",
+            "batch": "ST-303",
+            "claim_rows": [
+              {
+                "event": "C-3303",
+                "line": 20
+              },
+              {
+                "event": "",
+                "line": 21
+              }
+            ],
+            "claimed_cents": 66000,
+            "duplicate_keys": [],
+            "fee_variances": [],
+            "missing_keys": [
+              "F-3303"
+            ],
+            "reasons": [
+              "allocation-key-mismatch",
+              "blank-posting-key"
+            ],
+            "unexpected_keys": []
+          },
+          {
+            "bank_cents": 3500,
+            "bank_date": "2026-03-30",
+            "bank_reference": "B-0330",
+            "batch": "ST-399",
+            "reasons": [
+              "unlinked-bank-credit"
+            ]
+          }
+        ],
+        "fee_checks": [
+          {
+            "activity_date": "2026-03-04",
+            "actual_cents": 4250,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-3301",
+            "effective_on": "2026-02-15",
+            "expected_cents": 4250,
+            "fee_event": "F-3301",
+            "fee_posted_date": "2026-03-05",
+            "fixed_cents": 25,
+            "sale": "S-3301"
+          },
+          {
+            "activity_date": "2026-03-12",
+            "actual_cents": 2951,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-3302",
+            "effective_on": "2026-02-15",
+            "expected_cents": 2951,
+            "fee_event": "F-3302",
+            "fee_posted_date": "2026-03-13",
+            "fixed_cents": 25,
+            "sale": "S-3302"
+          },
+          {
+            "activity_date": "2026-03-24",
+            "actual_cents": 2170,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-3303",
+            "effective_on": "2026-02-15",
+            "expected_cents": 2170,
+            "fee_event": "F-3303",
+            "fee_posted_date": "2026-03-25",
+            "fixed_cents": 25,
+            "sale": "S-3303"
+          },
+          {
+            "activity_date": "2026-03-28",
+            "actual_cents": 1374,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-3304",
+            "effective_on": "2026-02-15",
+            "expected_cents": 1374,
+            "fee_event": "F-3304",
+            "fee_posted_date": "2026-03-29",
+            "fixed_cents": 25,
+            "sale": "S-3304"
+          }
+        ],
+        "month": "2026-03",
+        "movement": {
+          "capture": 327540,
+          "fee": -10745,
+          "refund": -17250
+        },
+        "opening_cents": 331217,
+        "pending_cents": 40126,
+        "posted_cents": 360166,
+        "released_cents": 205747,
+        "unassigned_cents": 0
+      }
+    ],
+    "forecast": {
+      "benchmark_mae_cents": 82615,
+      "n": 3,
+      "periods": [
+        {
+          "actual_available_on": "2026-02-02",
+          "actual_cents": 141360,
+          "benchmark_cents": 143000,
+          "benchmark_error_cents": 1640,
+          "benchmark_month": "2025-11",
+          "error_cents": 4875,
+          "estimate_cents": 146235,
+          "later_rows_excluded": 1,
+          "month": "2026-01",
+          "origin": "2025-12-31",
+          "plan": [
+            {
+              "activity_on": "2026-01-04",
+              "bulletin": "STANDARD v1",
+              "due_on": "2026-01-10",
+              "fee_cents": 3765,
+              "gross_cents": 150000,
+              "known_on": "2025-12-27",
+              "net_cents": 146235,
+              "plan_id": "A-011",
+              "refund_cents": 0
+            }
+          ]
+        },
+        {
+          "actual_available_on": "2026-03-02",
+          "actual_cents": 427399,
+          "benchmark_cents": 400000,
+          "benchmark_error_cents": -27399,
+          "benchmark_month": "2025-12",
+          "error_cents": -7537,
+          "estimate_cents": 419862,
+          "later_rows_excluded": 1,
+          "month": "2026-02",
+          "origin": "2026-01-31",
+          "plan": [
+            {
+              "activity_on": "2026-01-25",
+              "bulletin": "STANDARD v1",
+              "due_on": "2026-02-02",
+              "fee_cents": 2465,
+              "gross_cents": 98000,
+              "known_on": "2026-01-27",
+              "net_cents": 95535,
+              "plan_id": "A-021",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-02-06",
+              "bulletin": "CHANGE-26 v1",
+              "due_on": "2026-02-09",
+              "fee_cents": 3763,
+              "gross_cents": 115000,
+              "known_on": "2026-01-28",
+              "net_cents": 111237,
+              "plan_id": "A-022",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-02-12",
+              "bulletin": "CHANGE-26 v1",
+              "due_on": "2026-02-16",
+              "fee_cents": 4088,
+              "gross_cents": 125000,
+              "known_on": "2026-01-29",
+              "net_cents": 120912,
+              "plan_id": "A-023",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-02-14",
+              "bulletin": "CHANGE-26 v1",
+              "due_on": "2026-02-18",
+              "fee_cents": 3122,
+              "gross_cents": 95300,
+              "known_on": "2026-01-30",
+              "net_cents": 92178,
+              "plan_id": "A-024",
+              "refund_cents": 0
+            }
+          ]
+        },
+        {
+          "actual_available_on": "2026-04-02",
+          "actual_cents": 360166,
+          "benchmark_cents": 141360,
+          "benchmark_error_cents": -218806,
+          "benchmark_month": "2026-01",
+          "error_cents": 3233,
+          "estimate_cents": 363399,
+          "later_rows_excluded": 1,
+          "month": "2026-03",
+          "origin": "2026-02-28",
+          "plan": [
+            {
+              "activity_on": "2026-02-15",
+              "bulletin": "CHANGE-26 v2",
+              "due_on": "2026-03-02",
+              "fee_cents": 3293,
+              "gross_cents": 100540,
+              "known_on": "2026-02-22",
+              "net_cents": 97247,
+              "plan_id": "A-031",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-03-04",
+              "bulletin": "CHANGE-26 v2",
+              "due_on": "2026-03-09",
+              "fee_cents": 4153,
+              "gross_cents": 127000,
+              "known_on": "2026-02-24",
+              "net_cents": 105597,
+              "plan_id": "A-032",
+              "refund_cents": 17250
+            },
+            {
+              "activity_on": "2026-03-12",
+              "bulletin": "CHANGE-26 v2",
+              "due_on": "2026-03-17",
+              "fee_cents": 3080,
+              "gross_cents": 94000,
+              "known_on": "2026-02-25",
+              "net_cents": 90920,
+              "plan_id": "A-033",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-03-24",
+              "bulletin": "CHANGE-26 v2",
+              "due_on": "2026-03-27",
+              "fee_cents": 2365,
+              "gross_cents": 72000,
+              "known_on": "2026-02-26",
+              "net_cents": 69635,
+              "plan_id": "A-034",
+              "refund_cents": 0
+            }
+          ]
+        }
+      ],
+      "plan_mae_cents": 5215
+    }
+  },
+  "controls": {
+    "forecast_holdouts": 3,
+    "monthly_value_checks": 42
+  },
+  "corrected": {
+    "closes": [
+      {
+        "activity_cents": 236895,
+        "bank_hold_cents": 0,
+        "close_on": "2026-01-31",
+        "closing_cents": 95535,
+        "cross_period_refunds": [],
+        "exceptions": [],
+        "fee_checks": [
+          {
+            "activity_date": "2026-01-06",
+            "actual_cents": 3640,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-1101",
+            "effective_on": "2025-10-01",
+            "expected_cents": 3640,
+            "fee_event": "F-1101",
+            "fee_posted_date": "2026-01-07",
+            "fixed_cents": 15,
+            "sale": "S-1101"
+          },
+          {
+            "activity_date": "2026-01-25",
+            "actual_cents": 2465,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-1102",
+            "effective_on": "2025-10-01",
+            "expected_cents": 2465,
+            "fee_event": "F-1102",
+            "fee_posted_date": "2026-01-26",
+            "fixed_cents": 15,
+            "sale": "S-1102"
+          }
+        ],
+        "month": "2026-01",
+        "movement": {
+          "capture": 243000,
+          "fee": -6105,
+          "refund": 0
+        },
+        "opening_cents": 0,
+        "pending_cents": 95535,
+        "posted_cents": 141360,
+        "released_cents": 141360,
+        "unassigned_cents": 0
+      },
+      {
+        "activity_cents": 429111,
+        "bank_hold_cents": 0,
+        "close_on": "2026-02-28",
+        "closing_cents": 97247,
+        "cross_period_refunds": [],
+        "exceptions": [],
+        "fee_checks": [
+          {
+            "activity_date": "2026-02-06",
+            "actual_cents": 3015,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-2201",
+            "effective_on": "2025-10-01",
+            "expected_cents": 3015,
+            "fee_event": "F-2201",
+            "fee_posted_date": "2026-02-07",
+            "fixed_cents": 15,
+            "sale": "S-2201"
+          },
+          {
+            "activity_date": "2026-02-08",
+            "actual_cents": 3015,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-2202",
+            "effective_on": "2025-10-01",
+            "expected_cents": 3015,
+            "fee_event": "F-2202",
+            "fee_posted_date": "2026-02-09",
+            "fixed_cents": 15,
+            "sale": "S-2202"
+          },
+          {
+            "activity_date": "2026-02-14",
+            "actual_cents": 2526,
+            "basis_points": 250,
+            "bulletin": "STANDARD v1",
+            "capture_event": "C-2203",
+            "effective_on": "2025-10-01",
+            "expected_cents": 2526,
+            "fee_event": "F-2203",
+            "fee_posted_date": "2026-02-15",
+            "fixed_cents": 15,
+            "sale": "S-2203"
+          },
+          {
+            "activity_date": "2026-02-15",
+            "actual_cents": 3293,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-2204",
+            "effective_on": "2026-02-15",
+            "expected_cents": 3293,
+            "fee_event": "F-2204",
+            "fee_posted_date": "2026-02-16",
+            "fixed_cents": 25,
+            "sale": "S-2204"
+          }
+        ],
+        "month": "2026-02",
+        "movement": {
+          "capture": 440960,
+          "fee": -11849,
+          "refund": 0
+        },
+        "opening_cents": 95535,
+        "pending_cents": 97247,
+        "posted_cents": 427399,
+        "released_cents": 427399,
+        "unassigned_cents": 0
+      },
+      {
+        "activity_cents": 299545,
+        "bank_hold_cents": 154419,
+        "close_on": "2026-03-31",
+        "closing_cents": 191045,
+        "cross_period_refunds": [
+          {
+            "capture_on": "2026-01-06",
+            "event": "R-1101",
+            "refund_cents": -17250,
+            "refund_on": "2026-03-05",
+            "sale": "S-1101"
+          }
+        ],
+        "exceptions": [
+          {
+            "approved_cents": 87089,
+            "approved_keys": [
+              "C-3302",
+              "F-3302"
+            ],
+            "bank_cents": 87089,
+            "bank_date": "2026-03-17",
+            "bank_reference": "B-0317",
+            "batch": "ST-302",
+            "claim_rows": [
+              {
+                "event": "C-3302",
+                "line": 17
+              },
+              {
+                "event": "F-3302",
+                "line": 18
+              },
+              {
+                "event": "F-3302",
+                "line": 19
+              }
+            ],
+            "claimed_cents": 84138,
+            "duplicate_keys": [
+              "F-3302"
+            ],
+            "fee_variances": [],
+            "missing_keys": [],
+            "reasons": [
+              "duplicate-posting-key"
+            ],
+            "unexpected_keys": []
+          },
+          {
+            "approved_cents": 63830,
+            "approved_keys": [
+              "C-3303",
+              "F-3303"
+            ],
+            "bank_cents": 63830,
+            "bank_date": "2026-03-27",
+            "bank_reference": "B-0327",
+            "batch": "ST-303",
+            "claim_rows": [
+              {
+                "event": "C-3303",
+                "line": 20
+              },
+              {
+                "event": "",
+                "line": 21
+              }
+            ],
+            "claimed_cents": 66000,
+            "duplicate_keys": [],
+            "fee_variances": [],
+            "missing_keys": [
+              "F-3303"
+            ],
+            "reasons": [
+              "allocation-key-mismatch",
+              "blank-posting-key"
+            ],
+            "unexpected_keys": []
+          },
+          {
+            "bank_cents": 3500,
+            "bank_date": "2026-03-30",
+            "bank_reference": "B-0330",
+            "batch": "ST-399",
+            "reasons": [
+              "unlinked-bank-credit"
+            ]
+          }
+        ],
+        "fee_checks": [
+          {
+            "activity_date": "2026-03-04",
+            "actual_cents": 4250,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-3301",
+            "effective_on": "2026-02-15",
+            "expected_cents": 4250,
+            "fee_event": "F-3301",
+            "fee_posted_date": "2026-03-05",
+            "fixed_cents": 25,
+            "sale": "S-3301"
+          },
+          {
+            "activity_date": "2026-03-12",
+            "actual_cents": 2951,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-3302",
+            "effective_on": "2026-02-15",
+            "expected_cents": 2951,
+            "fee_event": "F-3302",
+            "fee_posted_date": "2026-03-13",
+            "fixed_cents": 25,
+            "sale": "S-3302"
+          },
+          {
+            "activity_date": "2026-03-24",
+            "actual_cents": 2170,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-3303",
+            "effective_on": "2026-02-15",
+            "expected_cents": 2170,
+            "fee_event": "F-3303",
+            "fee_posted_date": "2026-03-25",
+            "fixed_cents": 25,
+            "sale": "S-3303"
+          },
+          {
+            "activity_date": "2026-03-28",
+            "actual_cents": 1374,
+            "basis_points": 325,
+            "bulletin": "CHANGE-26 v2",
+            "capture_event": "C-3304",
+            "effective_on": "2026-02-15",
+            "expected_cents": 1374,
+            "fee_event": "F-3304",
+            "fee_posted_date": "2026-03-29",
+            "fixed_cents": 25,
+            "sale": "S-3304"
+          }
+        ],
+        "month": "2026-03",
+        "movement": {
+          "capture": 327540,
+          "fee": -10745,
+          "refund": -17250
+        },
+        "opening_cents": 97247,
+        "pending_cents": 40126,
+        "posted_cents": 360166,
+        "released_cents": 205747,
+        "unassigned_cents": 0
+      }
+    ],
+    "forecast": {
+      "benchmark_mae_cents": 82615,
+      "n": 3,
+      "periods": [
+        {
+          "actual_available_on": "2026-02-02",
+          "actual_cents": 141360,
+          "benchmark_cents": 143000,
+          "benchmark_error_cents": 1640,
+          "benchmark_month": "2025-11",
+          "error_cents": 4875,
+          "estimate_cents": 146235,
+          "later_rows_excluded": 1,
+          "month": "2026-01",
+          "origin": "2025-12-31",
+          "plan": [
+            {
+              "activity_on": "2026-01-04",
+              "bulletin": "STANDARD v1",
+              "due_on": "2026-01-10",
+              "fee_cents": 3765,
+              "gross_cents": 150000,
+              "known_on": "2025-12-27",
+              "net_cents": 146235,
+              "plan_id": "A-011",
+              "refund_cents": 0
+            }
+          ]
+        },
+        {
+          "actual_available_on": "2026-03-02",
+          "actual_cents": 427399,
+          "benchmark_cents": 400000,
+          "benchmark_error_cents": -27399,
+          "benchmark_month": "2025-12",
+          "error_cents": -7537,
+          "estimate_cents": 419862,
+          "later_rows_excluded": 1,
+          "month": "2026-02",
+          "origin": "2026-01-31",
+          "plan": [
+            {
+              "activity_on": "2026-01-25",
+              "bulletin": "STANDARD v1",
+              "due_on": "2026-02-02",
+              "fee_cents": 2465,
+              "gross_cents": 98000,
+              "known_on": "2026-01-27",
+              "net_cents": 95535,
+              "plan_id": "A-021",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-02-06",
+              "bulletin": "CHANGE-26 v1",
+              "due_on": "2026-02-09",
+              "fee_cents": 3763,
+              "gross_cents": 115000,
+              "known_on": "2026-01-28",
+              "net_cents": 111237,
+              "plan_id": "A-022",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-02-12",
+              "bulletin": "CHANGE-26 v1",
+              "due_on": "2026-02-16",
+              "fee_cents": 4088,
+              "gross_cents": 125000,
+              "known_on": "2026-01-29",
+              "net_cents": 120912,
+              "plan_id": "A-023",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-02-14",
+              "bulletin": "CHANGE-26 v1",
+              "due_on": "2026-02-18",
+              "fee_cents": 3122,
+              "gross_cents": 95300,
+              "known_on": "2026-01-30",
+              "net_cents": 92178,
+              "plan_id": "A-024",
+              "refund_cents": 0
+            }
+          ]
+        },
+        {
+          "actual_available_on": "2026-04-02",
+          "actual_cents": 360166,
+          "benchmark_cents": 141360,
+          "benchmark_error_cents": -218806,
+          "benchmark_month": "2026-01",
+          "error_cents": 3233,
+          "estimate_cents": 363399,
+          "later_rows_excluded": 1,
+          "month": "2026-03",
+          "origin": "2026-02-28",
+          "plan": [
+            {
+              "activity_on": "2026-02-15",
+              "bulletin": "CHANGE-26 v2",
+              "due_on": "2026-03-02",
+              "fee_cents": 3293,
+              "gross_cents": 100540,
+              "known_on": "2026-02-22",
+              "net_cents": 97247,
+              "plan_id": "A-031",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-03-04",
+              "bulletin": "CHANGE-26 v2",
+              "due_on": "2026-03-09",
+              "fee_cents": 4153,
+              "gross_cents": 127000,
+              "known_on": "2026-02-24",
+              "net_cents": 105597,
+              "plan_id": "A-032",
+              "refund_cents": 17250
+            },
+            {
+              "activity_on": "2026-03-12",
+              "bulletin": "CHANGE-26 v2",
+              "due_on": "2026-03-17",
+              "fee_cents": 3080,
+              "gross_cents": 94000,
+              "known_on": "2026-02-25",
+              "net_cents": 90920,
+              "plan_id": "A-033",
+              "refund_cents": 0
+            },
+            {
+              "activity_on": "2026-03-24",
+              "bulletin": "CHANGE-26 v2",
+              "due_on": "2026-03-27",
+              "fee_cents": 2365,
+              "gross_cents": 72000,
+              "known_on": "2026-02-26",
+              "net_cents": 69635,
+              "plan_id": "A-034",
+              "refund_cents": 0
+            }
+          ]
+        }
+      ],
+      "plan_mae_cents": 5215
+    }
+  },
+  "recovery": {
+    "baseline_sha256": "9fd964fe6e79afb5d5ebfcff66aae9c462ef30d37ed6d7c127dbdcd9eb049ed3",
+    "corrected_sha256": "f093ec39340c0e64981159ed1e670b4285e17bd1aa368d2b50799c403bc8d18e",
+    "fault_exit": 74,
+    "prior_bytes_preserved": true,
+    "repeat_no_write": true,
+    "restart_matches_staged_bytes": true
+  },
+  "source_sha256": {
+    "baseline": {
+      "activity.csv": "5614084449987d9eb458e8a25f68b17f2e12febdf9defb1ef341a799aabce5b3",
+      "advance_register.csv": "3b06fff1f1fb5fbbcc6f5b7d89d45a7a6682a342e5c1467a01b6f5b818e1dc7e",
+      "allocation-v1.csv": "f8b1b17352664adfe4d957f6560cd42fd3db1a4a36efe973fce3db6d52dd684c",
+      "bank.csv": "eb2c866022b1f4bd9885a135d8ddc4f6efad6df75a4932b9bc8caba06f03994f",
+      "cashbook.csv": "0dda4d76c4aea5fe88b07f4056cece045b5c7d0e27c2ba9465b803f4b35f5df2",
+      "fee_bulletins.csv": "d88a08067054f760f85ce54f8100d4ebe17b16b6761750c70ad55f88a8c55c04",
+      "forecast_windows.csv": "9425621ae3c57e72810f86ce4a58cc4be35114b02ae792d823040808c0a6483d",
+      "remittance.csv": "e66fea3f64038cb4b61bb481a45a0129bd480730b2cab665f21eb04e18edd065"
+    },
+    "corrected": {
+      "activity.csv": "5614084449987d9eb458e8a25f68b17f2e12febdf9defb1ef341a799aabce5b3",
+      "advance_register.csv": "3b06fff1f1fb5fbbcc6f5b7d89d45a7a6682a342e5c1467a01b6f5b818e1dc7e",
+      "allocation-v2.csv": "e37d789928fd788c0a0368550cb64b8ef81db9d5200e9a969726e3a0b10c9249",
+      "bank.csv": "eb2c866022b1f4bd9885a135d8ddc4f6efad6df75a4932b9bc8caba06f03994f",
+      "cashbook.csv": "0dda4d76c4aea5fe88b07f4056cece045b5c7d0e27c2ba9465b803f4b35f5df2",
+      "fee_bulletins.csv": "d88a08067054f760f85ce54f8100d4ebe17b16b6761750c70ad55f88a8c55c04",
+      "forecast_windows.csv": "9425621ae3c57e72810f86ce4a58cc4be35114b02ae792d823040808c0a6483d",
+      "remittance.csv": "e66fea3f64038cb4b61bb481a45a0129bd480730b2cab665f21eb04e18edd065"
+    }
+  }
+}

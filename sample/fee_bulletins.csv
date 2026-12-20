@@ -1,0 +1,4 @@
+bulletin,version,published_on,effective_on,rate_bps,fixed_cents
+STANDARD,1,2025-09-01,2025-10-01,250,15
+CHANGE-26,1,2026-01-22,2026-02-01,325,25
+CHANGE-26,2,2026-02-09,2026-02-15,325,25

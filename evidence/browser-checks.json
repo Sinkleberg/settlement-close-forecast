@@ -1,0 +1,34 @@
+{
+  "browser": "Chromium 160.0.8195.19",
+  "mode": "offline file preview, no GPU",
+  "dimensions_px": [
+    2880,
+    1800
+  ],
+  "viewport_css_px": [
+    1440,
+    900
+  ],
+  "mobile_css_px": [
+    390,
+    844
+  ],
+  "report_footer_bottom_css_px": 860.5,
+  "checks": [
+    "desktop title",
+    "UTF-8 period label and separator",
+    "UTF-8 correction arrow",
+    "real corrected metrics",
+    "monthly verified receipts",
+    "forecast discloses benchmark win",
+    "same-cash correction",
+    "desktop viewport width fits",
+    "complete dashboard within screenshot",
+    "capture dimensions",
+    "mobile viewport width fits",
+    "mobile close and forecast remain available",
+    "mobile exceptions remain visible",
+    "zero non-file requests",
+    "zero page errors"
+  ]
+}
