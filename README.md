@@ -1,5 +1,7 @@
 # Settlement close and cash forecast
 
+![March settlement review. Out of $3,601.66 in bank credits, $2,057.47 cleared and $1,544.19 stayed on hold.](evidence/cover.png)
+
 [Open the offline report](report.html) · [View the 2880 × 1800 preview](evidence/settlement-review.png) · [Inspect the recorded evidence](evidence/result.json)
 
 ![Three monthly closes, a same-total allocation correction and cutoff-based forecast results](evidence/settlement-review.png)
